@@ -1,0 +1,1 @@
+Discpline rule straetgy
